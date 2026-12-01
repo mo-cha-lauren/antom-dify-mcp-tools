@@ -85,7 +85,7 @@ async def _execute(token: str, tool_name: str | None, arguments: dict | None):
         async with streamable_http_client(SERVER_URL, http_client=http) as streams:
             async with ClientSession(
                 *streams, read_timeout_seconds=30,
-                client_info=Implementation(name="antom-dify-mcp-tools", version="0.0.4"),
+                client_info=Implementation(name="antom-dify-mcp-tools", version="0.0.5"),
             ) as session:
                 await session.initialize()
                 server_tools = []
