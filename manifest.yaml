@@ -2,6 +2,9 @@ version: 0.0.5
 type: plugin
 author: antom
 name: antom_mcp_tools
+tags:
+  - finance
+  - business
 label:
   en_US: Antom MCP Tools
   zh_Hans: Antom MCP 工具
