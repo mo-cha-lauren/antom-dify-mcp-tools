@@ -19,7 +19,7 @@ Include the plugin version and a redacted error message.
 **Antom developer MCP access requires an allowlist application.** Sign up as a
 merchant first, then apply separately for MCP access.
 
-1. **New to Antom?** [Start merchant onboarding](https://s.antom.com/ruzhu).
+1. **New to Antom?** [Start merchant onboarding](https://s.antom.com/joinDify).
    If you already have an Antom merchant account, go to step 2.
 2. **Apply for the MCP allowlist.** Email
    [Antom integration support](mailto:pub_antom_integration_service@antom.com)
