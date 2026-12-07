@@ -40,7 +40,7 @@ See the [Antom MCP access guide](https://docs.antom.com/ac/ref/mcp) for details.
 
 1. Build the package with the official Dify Plugin CLI. From the source
    repository root, run
-   `dify plugin package . -o ../antom_mcp_tools-0.0.5.difypkg`.
+   `dify plugin package . -o ../antom_mcp_tools-0.0.6.difypkg`.
 2. In Dify, open **Integrations > Install > Local package** and choose the package.
    Use a workspace that permits local packages. After installation, open
    **Integrations > Tools > Tool Plugin**, search for **Antom**, and open
@@ -58,6 +58,11 @@ See the [Antom MCP access guide](https://docs.antom.com/ac/ref/mcp) for details.
 6. Add **Call an Antom tool**, select the same credential, and enter that name
    and an `arguments` JSON object string matching the schema. Before each call,
    the plugin checks the current server listing and validates the arguments.
+
+### Changes in 0.0.6
+
+The plugin and tool provider now display the Antom logo in place of the blue
+letter A icon. OAuth, tool discovery and invocation behavior are unchanged.
 
 ### Changes in 0.0.5
 

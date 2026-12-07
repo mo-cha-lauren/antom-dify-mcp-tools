@@ -7,7 +7,7 @@ identity:
   description:
     en_US: Apply for the Antom MCP merchant allowlist before authorizing tool calls in Dify. See the README for onboarding.
     zh_Hans: 请先申请 Antom MCP 商户白名单，获批后在 Dify 授权调用工具。新用户入驻入口见 README。
-  icon: icon.svg
+  icon: icon.png
   tags: [business, utilities]
 oauth_schema:
   client_schema:
