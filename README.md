@@ -44,10 +44,6 @@ Dify stores OAuth credentials. Tool names and arguments go to Antom; results ret
 
 A historical 0.0.3 Dify Cloud merchant-profile query succeeded. This release adds no new live installation or merchant-call verification. Automatic credential renewal remains unverified after a previous refresh failure; reauthorization restored that workspace. Revoke access through **Antom Dashboard > Settings > Session management > OAuth Sessions**.
 
-## Updates, development and support
-
-**0.0.6** replaces the blue A icon with the Antom logo and provides English and Simplified Chinese guides. OAuth and tool behavior are unchanged. Review release notes before updating; remote schema changes may require workflow adjustments.
-
-[Source repository](https://github.com/mo-cha-lauren/antom-dify-mcp-tools): install `requirements.txt` and `pytest` in an isolated Python 3.12 environment. Run `python -m pytest -q tests` for simulated-service tests. Build with `dify plugin package . -o ../antom_mcp_tools-0.0.6.difypkg`; install through **Integrations > Install > Local package** where permitted. Follow [Dify's package validation guide](https://docs.dify.ai/en/develop-plugin/publishing/marketplace-listing/submit-plugin-to-marketplace).
+## Support
 
 Contact [the maintainer](mailto:luoxiaofan.lxf@ant-intl.com) or open a [GitHub issue](https://github.com/mo-cha-lauren/antom-dify-mcp-tools/issues) with the version and a redacted error. Keep credentials and merchant data out of public reports.

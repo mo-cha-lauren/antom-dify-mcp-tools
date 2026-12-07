@@ -44,10 +44,6 @@ OAuth 凭据由 Dify 存储。工具名称和参数会发送给 Antom，结果�
 
 历史 0.0.3 版本已在 Dify Cloud 成功查询一次商户资料。本次版本没有新增线上安装或真实商户调用验收。此前一次凭据刷新失败后，通过重新授权恢复了该工作区；令牌到期后的自动续期仍待验证。撤销授权可前往 **Antom Dashboard > Settings > Session management > OAuth Sessions**。
 
-## 更新、开发与支持
-
-**0.0.6** 将蓝底 A 图标替换为 Antom Logo，并提供英文和简体中文使用说明。OAuth 和工具行为保持不变。更新前请阅读版本说明；服务端参数定义变化可能需要同步调整工作流。
-
-[源码仓库](https://github.com/mo-cha-lauren/antom-dify-mcp-tools)：在隔离的 Python 3.12 环境中安装 `requirements.txt` 和 `pytest`，运行 `python -m pytest -q tests` 执行模拟服务测试。使用 `dify plugin package . -o ../antom_mcp_tools-0.0.6.difypkg` 打包，再在工作区允许时通过 **Integrations > Install > Local package（集成 > 安装 > 本地插件包）** 安装。提交前按 [Dify 包校验指南](https://docs.dify.ai/en/develop-plugin/publishing/marketplace-listing/submit-plugin-to-marketplace)验证。
+## 支持
 
 需要插件支持时，请联系[维护者](mailto:luoxiaofan.lxf@ant-intl.com)，或提交 [GitHub Issue](https://github.com/mo-cha-lauren/antom-dify-mcp-tools/issues)，附上插件版本和脱敏错误信息。请勿在公开反馈中提供凭据或商户数据。
